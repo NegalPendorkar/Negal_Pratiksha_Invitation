@@ -409,9 +409,12 @@
       font-family: var(--font-display);
       font-size: clamp(1.65rem, 6.5vw, 2.8rem);
       font-weight: 700;
-      background: linear-gradient(135deg, #F6E6B4 0%, #E5C158 45%, #C59B27 75%, #F6E6B4 100%);
+      color: var(--gold-bright);
+      background: linear-gradient(135deg, #FFF7DC 0%, #F6E6B4 35%, #E5C158 70%, #F6E6B4 100%);
       -webkit-background-clip: text;
+      background-clip: text;
       -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 12px rgba(229, 193, 88, 0.38));
       letter-spacing: 1.5px;
       margin-bottom: 6px;
       position: relative;
@@ -640,9 +643,12 @@
       font-size: clamp(2.1rem, 8.2vw, 4.4rem);
       font-weight: 700;
       line-height: 1.18;
-      background: linear-gradient(135deg, #FFF5D6 0%, #E5C158 45%, #C59B27 78%, #F6E6B4 100%);
+      color: var(--gold-bright);
+      background: linear-gradient(135deg, #FFF8E1 0%, #F6E6B4 40%, #E5C158 75%, #FFF2C6 100%);
       -webkit-background-clip: text;
+      background-clip: text;
       -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 3px 16px rgba(229, 193, 88, 0.35));
       margin-bottom: 8px;
     }
 
@@ -1295,6 +1301,25 @@
       color: rgba(246, 230, 180, 0.58);
     }
 
+    .couple-highlight {
+      color: #F6E6B4;
+      font-weight: 700;
+      text-shadow: 0 1px 10px rgba(229, 193, 88, 0.35);
+    }
+
+    @media (max-width: 768px) {
+      .opening-names,
+      .hero-couple-names {
+        background: none !important;
+        -webkit-background-clip: border-box !important;
+        background-clip: border-box !important;
+        -webkit-text-fill-color: #F6E6B4 !important;
+        color: #F6E6B4 !important;
+        text-shadow: 0 2px 14px rgba(242, 156, 56, 0.45), 0 0 24px rgba(229, 193, 88, 0.25);
+        filter: none;
+      }
+    }
+
     /* ==========================================================================
        13. PORTRAIT & MOBILE SCREEN OPTIMIZATIONS
        ========================================================================== */
@@ -1819,7 +1844,7 @@
           </p>
 
           <p class="english-blessing">
-            “Your gracious presence and heartfelt blessings will make the beginning of Negal &amp; Pratiksha’s new journey truly memorable.”
+            “Your gracious presence and heartfelt blessings will make the beginning of <span class="couple-highlight">Negal &amp; Pratiksha</span>’s new journey truly memorable.”
           </p>
 
           <div class="hosts-box">
