@@ -1367,16 +1367,26 @@
       }
 
       .countdown-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        max-width: 340px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        max-width: 100%;
         margin-left: auto;
         margin-right: auto;
-        gap: 12px;
+        gap: 6px;
       }
 
       .countdown-box {
-        padding: 18px 8px;
-        border-radius: 14px;
+        padding: 14px 4px;
+        border-radius: 12px;
+      }
+
+      .countdown-number {
+        font-size: clamp(1.15rem, 4.8vw, 1.65rem);
+        margin-bottom: 4px;
+      }
+
+      .countdown-label {
+        font-size: clamp(0.52rem, 2.1vw, 0.65rem);
+        letter-spacing: 0.8px;
       }
 
       .top-nav {
@@ -1617,7 +1627,7 @@
                 <circle cx="95" cy="58" r="2.8" fill="#E5C158"/>
                 <circle cx="165" cy="58" r="2.8" fill="#E5C158"/>
 
-                <text x="130" y="116" text-anchor="middle" fill="url(#royalGoldGrad)" font-family="'Noto Serif Devanagari', serif" font-size="30" font-weight="700">
+                <text x="130" y="116" text-anchor="middle" fill="#FFF6D6" stroke="#E5C158" stroke-width="0.6" font-family="'Noto Serif Devanagari', serif" font-size="30" font-weight="700">
                   नेगल ♥ प्रतिक्षा
                 </text>
                 <line x1="72" y1="132" x2="188" y2="132" stroke="url(#royalGoldGrad)" stroke-width="1.2" opacity="0.8"/>
